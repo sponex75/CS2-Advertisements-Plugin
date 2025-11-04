@@ -1,0 +1,51 @@
+{
+  "Enabled": true,
+  "IntervalSeconds": 120.0,
+  "RandomOrder": false,
+  "ShowInCenter": false,
+  "Prefix": "[SERVER]",
+  "PrefixColor": "Green",
+  
+  "Messages": [
+    {
+      "Text": "========================================",
+      "Color": "Gold",
+      "Enabled": true
+    },
+    {
+      "Text": "  Bine ai venit pe serverul nostru!",
+      "Color": "Green",
+      "Enabled": true
+    },
+    {
+      "Text": "========================================",
+      "Color": "Gold",
+      "Enabled": true
+    },
+    {
+      "Text": "> Viziteaza site-ul: www.example.com",
+      "Color": "LightBlue",
+      "Enabled": true
+    },
+    {
+      "Text": "> Discord: discord.gg/example",
+      "Color": "Purple",
+      "Enabled": true
+    },
+    {
+      "Text": "> Respecta regulile serverului!",
+      "Color": "Yellow",
+      "Enabled": true
+    },
+    {
+      "Text": "> Distreaza-te pe server!",
+      "Color": "Orange",
+      "Enabled": true
+    },
+    {
+      "Text": "> Raporteaza hackerii: !report",
+      "Color": "Red",
+      "Enabled": true
+    }
+  ]
+}
